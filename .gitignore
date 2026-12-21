@@ -1,0 +1,12 @@
+# En claro / material interno: NUNCA se publica (solo se publica app/)
+/index.html
+/lib/
+/build/
+/proyectos/
+/videos/
+/_tmp/
+/scripts/
+/pwa/
+/publicar.ps1
+*.pdf
+*.mp4
